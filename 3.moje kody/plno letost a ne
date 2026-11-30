@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>První skript</title>
+</head>
+<body>
+
+    <h1 id="zprava"></h1>
+
+    <script>
+        let vek = Number(prompt("Zadej svůj věk:"));
+        
+
+        let nadpis = document.getElementById("zprava");
+
+        if (vek >= 18) { nadpis.textContent = "Jsi plnoletý."; } 
+        else { nadpis.textContent = "Nejsi plnoletý."; }
+    </script>
+</body>
+</html>
