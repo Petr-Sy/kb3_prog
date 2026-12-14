@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Funkce</title>
+</head>
+<body>
+    
+    <div id="vysledek"></div>
+
+    <script>
+
+        let sekundy = Number(prompt("Kolik sekund?"));
+
+        function prevodminuty(x) {
+            return x / 60;
+        }
+
+        let minuty = prevodminuty(sekundy);
+
+        document.write(minuty);
+    </script>
+</body>
+</html>
