@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Funkce</title>
+</head>
+<body>
+    
+    <p id="pozdrav" style="color: black;">Ahoj svete</p>
+
+    <p onclick="zmenBarvu()">Klikni</p>
+
+    <script>
+        function zmenBarvu() {
+            const pozdrav = document.getElementById("pozdrav");
+            if (pozdrav.style.color == "black") {
+                pozdrav.style.color = "pink";
+            } else {
+                pozdrav.style.color = "black";
+            }
+        }
+    </script>
+</body>
+</html>
