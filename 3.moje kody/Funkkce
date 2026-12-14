@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Funkce</title>
+</head>
+<body>
+    <!-- Zde chyběl element s id="pozdrav" -->
+    <div id="pozdrav"></div>
+
+    <script>
+        function tretiMocnina(x) {
+            return x * x * x;
+        }
+
+        function soucet(a, b) {
+            return a + b;
+        }
+
+        function pozdravUzivatele() {
+            document.getElementById("pozdrav").innerHTML = "Ahoj svete";
+        }
+
+        pozdravUzivatele();
+
+        let vysledek = soucet(5, 12);
+
+        document.write(tretiMocnina(3) + "<br>");
+        document.write(tretiMocnina(5) + "<br>");
+        document.write(tretiMocnina(10) + "<br>");
+    </script>
+</body>
+</html>
